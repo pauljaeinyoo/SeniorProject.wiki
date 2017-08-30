@@ -1,1 +1,1 @@
-Welcome to the SeniorProject wiki!
+For our senior project, we will be designing and implementing an RPG-style roguelike video game that will be turn based. Our levels will be randomly generated.
