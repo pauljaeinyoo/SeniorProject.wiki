@@ -1,1 +1,1 @@
-For our senior project, we will be designing and implementing an RPG-style roguelike video game that will be turn based. Our levels will be randomly generated.
+For our senior project, we will be designing and implementing an RPG-style roguelike video game that will be turn based. Our levels will be randomly generated. As we discussed in class, we will try to focus on creating interesting interactions between the player and the AI system.
