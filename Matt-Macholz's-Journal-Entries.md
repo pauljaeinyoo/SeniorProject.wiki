@@ -5,3 +5,7 @@ Week of: Saturday, August 26th - Friday, September 1st
 During the first week of our project, I at first tried to dive right in a begin programming immediately. This unfortunately did not work out extremely well, and it quickly became apparent I needed to do more research into how to approach this particular project. It was relatively easy to find resources online that helped educate me on some basic game design, but our meeting on Wednesday night was what really got our group off on the right foot in my opinion. Since then, I have been reading through the information from the webpage you suggested, as well as looked at some other resources that have helped me immensely. This research stage has me feeling confident in both my ability individually and my group's ability as a whole to be able to produce and interesting and fun game. With development just starting, I am excited to get this project underway.
 
 ----
+
+Week 2 Journal Entry
+
+For this week of our project, Paul and I started early development of our project. With help from the code that you showed us in class, we have a very preliminary game up and working. Our entire group is continuing to work together on development, but this week specifically me and Paul worked closely together. We have not run into many obstacles yet and so far everything has worked out fairly well. We are hoping to continue this trend for the early stages of our development and are hoping to not hit any major road blocks until we begin implementing some more complex code.
