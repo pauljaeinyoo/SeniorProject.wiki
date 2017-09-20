@@ -4,4 +4,4 @@ This first week I talked to the rest of the group and Dr. Dobies and was able to
 
 Week 2
 
-
+This week I did a lot of research into the libtcod Python rogue-like RPG. They have a great Wiki set up and a lot of information. I downloaded the python library as well and am going through the map building process. As an end goal we would like proceduraly built maps that are randomized but also possible to complete. For now, I am starting with the basics.  The generic object system and how it is going to interact with the map is the most fundamental part of our game. So I spent quite a while reviewing how it will be implemented so we can create a timeline.
