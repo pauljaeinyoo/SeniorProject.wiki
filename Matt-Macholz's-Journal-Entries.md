@@ -9,3 +9,9 @@ During the first week of our project, I at first tried to dive right in a begin 
 Week 2 Journal Entry
 
 For this week of our project, Paul and I started early development of our project. With help from the code that you showed us in class, we have a very preliminary game up and working. Our entire group is continuing to work together on development, but this week specifically me and Paul worked closely together. We have not run into many obstacles yet and so far everything has worked out fairly well. We are hoping to continue this trend for the early stages of our development and are hoping to not hit any major road blocks until we begin implementing some more complex code.
+
+----
+
+Week 3 Journal Entry
+
+This week, our group met all together to work on making some headway on our game. We made some good progress this weekend and helped each other work passed various obstacles that each one of us were facing. For example, I was having trouble with one of the libraries that was necessary for our project. I am not exactly sure what was causing these problems I was having, because everything seemed to be working, and then randomly broke. I was confused on how to fix this on my own, but with help from everyone in our group, we were able to work passed it. Other than that, our group felt very happy with the progress we made this week. Our game is up and running and we have been working with the field of view option, as well as some other baseline features for early gameplay. I can definitely say I have been having fun testing the game, because it pretty much only involves playing a video game that I have helped make!
