@@ -11,3 +11,6 @@ This week, Matthew and I met to discuss various roles and responsibilities. We u
 Week 3 Journal Entry
 
 This week, our group managed to have the '@' symbol appear on the screen, and get it move around. We also managed to get walls to appear, and for the '@' to pass over other symbols.
+
+Week 4 Journal Entry
+Our group met this week to brainstorm what we wanted to accomplish for this project. We talked about ambitious methods we could apply to this game, such as different levels of enemies and ranged weapons. We also played around with some settings in the games, such as different color schemes that would look more visually appealing to the players.
