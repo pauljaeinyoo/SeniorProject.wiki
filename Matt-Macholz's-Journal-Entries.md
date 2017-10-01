@@ -15,3 +15,10 @@ For this week of our project, Paul and I started early development of our projec
 Week 3 Journal Entry
 
 This week, our group met all together to work on making some headway on our game. We made some good progress this weekend and helped each other work passed various obstacles that each one of us were facing. For example, I was having trouble with one of the libraries that was necessary for our project. I am not exactly sure what was causing these problems I was having, because everything seemed to be working, and then randomly broke. I was confused on how to fix this on my own, but with help from everyone in our group, we were able to work passed it. Other than that, our group felt very happy with the progress we made this week. Our game is up and running and we have been working with the field of view option, as well as some other baseline features for early gameplay. I can definitely say I have been having fun testing the game, because it pretty much only involves playing a video game that I have helped make!
+
+
+----
+
+Week 4 Journal
+
+After presenting our project to our class at our sprint review on Wednesday, I do not think there is a ton for me to add onto what we discussed and showed about our game so far. We did have to do a bit of last minute scrambling to make sure the game was ready to be showed off to the class, but overall I am very happy with our group's project so far. As we mentioned in class, we have not run into a ton of annoying bugs thus far which we hope to keep up. The cross platforming between different operating systems proved to be a bit of a challenge earlier on, but have moved on progressively.
