@@ -5,3 +5,11 @@ This first week I talked to the rest of the group and Dr. Dobies and was able to
 Week 2
 
 This week I did a lot of research into the libtcod Python rogue-like RPG. They have a great Wiki set up and a lot of information. I downloaded the python library as well and am going through the map building process. As an end goal we would like proceduraly built maps that are randomized but also possible to complete. For now, I am starting with the basics.  The generic object system and how it is going to interact with the map is the most fundamental part of our game. So I spent quite a while reviewing how it will be implemented so we can create a timeline.
+
+Week 3 
+
+During this weeks' group meeting, we made substantial progress in player maneuverability. Not only did we have the '@' symbol come up and appear as the player, but we also integrated object collision. The player cannot walk through walls or enemies(work in progress). This collision detection is based off of our 'Tile' object which is the data structure representing every grid piece on our map. We hope to use this object to create elemental effects that could damage the player. Maybe an ice section or swamp section that would modify how the character moves. 
+
+Week 4
+
+This week was the big week for our sprint review. We had to meet a few times to decide how we were going to present and also make a finalized list of what we want as goals for our next sprint. I thought doing a live demo at the end of our presentation would be a great way to show off the foundation of our project. A big part of what we discussed as future goals was really around AI and combat. Gavin did a great job talking about a possibility in ranged combat. I also added a slide on the end for possible enemies which I thought was pretty great.
