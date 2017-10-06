@@ -10,3 +10,9 @@ Error: Incompatible architecture, python is i386, SDL2.dll is x64
 Process finished with exit code 1
 
 Above is the error. I will continue to look into solutions for this issue.
+
+Week 4 Entry
+We met and sorted out the final kinks within the game. We could not get our Orc AI to move so we decided to leave it as is for the sprint presentation because it still shows off what we accomplished with the enemies. I believe that we did a great job creating the presentation because we each had our own thing to add and speak about. All and all I was very happy with what we accomplished.
+
+Week 5
+For week 5 I decided to explore the combat system a little further and was testing a class that would be given to all attackable objects that would hold max hp, current hp, attack, and defense. I was able to add this to the Orc so that our Player could kill it.
