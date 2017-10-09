@@ -14,3 +14,6 @@ This week, our group managed to have the '@' symbol appear on the screen, and ge
 
 Week 4 Journal Entry
 Our group met this week to brainstorm what we wanted to accomplish for this project. We talked about ambitious methods we could apply to this game, such as different levels of enemies and ranged weapons. We also played around with some settings in the games, such as different color schemes that would look more visually appealing to the players.
+
+Week 5 Journal Entry
+We experimented with the combat system further, testing what was feasible to apply to the final game. 
