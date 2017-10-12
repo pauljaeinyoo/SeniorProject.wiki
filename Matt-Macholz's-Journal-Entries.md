@@ -22,3 +22,10 @@ This week, our group met all together to work on making some headway on our game
 Week 4 Journal
 
 After presenting our project to our class at our sprint review on Wednesday, I do not think there is a ton for me to add onto what we discussed and showed about our game so far. We did have to do a bit of last minute scrambling to make sure the game was ready to be showed off to the class, but overall I am very happy with our group's project so far. As we mentioned in class, we have not run into a ton of annoying bugs thus far which we hope to keep up. The cross platforming between different operating systems proved to be a bit of a challenge earlier on, but have moved on progressively.
+
+
+----
+
+Week 5 Journal
+
+I was very busy during midterms week so I did not get a chance to work very heavily on our project. However, I worked briefly on the combat system with my group members and explored some different ways we can experiment with it.
