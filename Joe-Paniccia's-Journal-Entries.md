@@ -16,3 +16,6 @@ We met and sorted out the final kinks within the game. We could not get our Orc 
 
 Week 5
 For week 5 I decided to explore the combat system a little further and was testing a class that would be given to all attackable objects that would hold max hp, current hp, attack, and defense. I was able to add this to the Orc so that our Player could kill it.
+
+Week 6
+During this week we worked on completing our graphical user interface. We also worked on adding Hit point bars for the player character and enemies. Another aspect we were working on was the inventory and Items for the player character which would change his attack and defense values.
