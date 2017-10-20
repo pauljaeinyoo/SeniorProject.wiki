@@ -17,3 +17,6 @@ Our group met this week to brainstorm what we wanted to accomplish for this proj
 
 Week 5 Journal Entry
 We experimented with the combat system further, testing what was feasible to apply to the final game. 
+
+Week 6 Journal Entry
+This week we worked on the GUI and items. We included status bars, and will continued to play around with the GUI to make it look better. We also experimented with different items that can be used in the game, and an inventory feature.
