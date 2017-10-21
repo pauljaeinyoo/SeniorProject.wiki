@@ -13,3 +13,11 @@ During this weeks' group meeting, we made substantial progress in player maneuve
 Week 4
 
 This week was the big week for our sprint review. We had to meet a few times to decide how we were going to present and also make a finalized list of what we want as goals for our next sprint. I thought doing a live demo at the end of our presentation would be a great way to show off the foundation of our project. A big part of what we discussed as future goals was really around AI and combat. Gavin did a great job talking about a possibility in ranged combat. I also added a slide on the end for possible enemies which I thought was pretty great.
+
+Week 5 
+
+For this week Joe and I went more into the combat system. More specifically we looked at attachable blocks and the use of our tile datatype to create more interactive objects.
+
+Week 7
+
+This was a fairly light week for the project because so many of us had a lot of midterms, but we got together for a little bit to discuss player effects as something to be added in the game.
