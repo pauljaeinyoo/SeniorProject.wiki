@@ -29,3 +29,10 @@ After presenting our project to our class at our sprint review on Wednesday, I d
 Week 5 Journal
 
 I was very busy during midterms week so I did not get a chance to work very heavily on our project. However, I worked briefly on the combat system with my group members and explored some different ways we can experiment with it.
+
+
+----
+
+Week 6 Journal
+
+This week we were focusing on graphical user interface. This included things like status bars for health bars and a smaller message log at the bottom of the screen. We also tried early development with some of the new items we were hoping to add to the game after sprint 1.
