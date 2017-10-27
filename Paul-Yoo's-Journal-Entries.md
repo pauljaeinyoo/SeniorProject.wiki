@@ -13,10 +13,17 @@ Week 3 Journal Entry
 This week, our group managed to have the '@' symbol appear on the screen, and get it move around. We also managed to get walls to appear, and for the '@' to pass over other symbols.
 
 Week 4 Journal Entry
+
 Our group met this week to brainstorm what we wanted to accomplish for this project. We talked about ambitious methods we could apply to this game, such as different levels of enemies and ranged weapons. We also played around with some settings in the games, such as different color schemes that would look more visually appealing to the players.
 
 Week 5 Journal Entry
+
 We experimented with the combat system further, testing what was feasible to apply to the final game. 
 
 Week 6 Journal Entry
+
 This week we worked on the GUI and items. We included status bars, and will continued to play around with the GUI to make it look better. We also experimented with different items that can be used in the game, and an inventory feature.
+
+Week 7 Journal Entry
+
+This week we worked further on the GUI and items. We customized the status bars to an aesthetic we were pleased with. I also did some research on other roguelike games to gain some inspiration on design and gameplay.
