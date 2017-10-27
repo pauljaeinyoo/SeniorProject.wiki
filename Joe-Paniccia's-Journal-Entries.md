@@ -19,3 +19,6 @@ For week 5 I decided to explore the combat system a little further and was testi
 
 Week 6
 During this week we worked on completing our graphical user interface. We also worked on adding Hit point bars for the player character and enemies. Another aspect we were working on was the inventory and Items for the player character which would change his attack and defense values.
+
+Week 7
+This previous week we worked on the aesthetics of our graphical user interface and customizing it to our liking. I also dug deeper into including new items. With this, I looked into new ways I could include on stat and attribute enhancers such as random books that once read would increase a random stat.
