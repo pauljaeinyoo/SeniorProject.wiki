@@ -36,3 +36,11 @@ I was very busy during midterms week so I did not get a chance to work very heav
 Week 6 Journal
 
 This week we were focusing on graphical user interface. This included things like status bars for health bars and a smaller message log at the bottom of the screen. We also tried early development with some of the new items we were hoping to add to the game after sprint 1.
+
+
+
+----
+
+Week 7 Journal
+
+This week we continued to work with the graphical user interface and customize it to be more to our liking. This was giving us a little bit of trouble just because of  some settings being a little annoying to deal with than we originally anticipated. We also looked more into the items that we were talking about implementing from last week's journal. We have not implemented any of the ranged weapons yet, but we are continuing to get them in the game.
