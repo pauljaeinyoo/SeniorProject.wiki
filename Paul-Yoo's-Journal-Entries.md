@@ -27,3 +27,6 @@ This week we worked on the GUI and items. We included status bars, and will cont
 Week 7 Journal Entry
 
 This week we worked further on the GUI and items. We customized the status bars to an aesthetic we were pleased with. I also did some research on other roguelike games to gain some inspiration on design and gameplay.
+
+Week 8 Journal Entry
+This week we perfected the items such as the scroll of lightning and the healing potion for the spring presentation. We also fixed the mouse hover feature.
