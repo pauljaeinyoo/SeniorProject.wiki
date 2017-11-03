@@ -18,6 +18,14 @@ Week 5
 
 For this week Joe and I went more into the combat system. More specifically we looked at attachable blocks and the use of our tile datatype to create more interactive objects.
 
-Week 7
+Week 6
 
 This was a fairly light week for the project because so many of us had a lot of midterms, but we got together for a little bit to discuss player effects as something to be added in the game.
+
+Week 7 
+
+This week we worked a lot on the graphical user interface or GUI. This aspect was basically the inventory menu and interaction with it. This presented a little bit of an issue when trying to add as many items as possible to the inventory. We set a cap at around 10 items. The GUI also is in part the active health bar in the bottom corner of the screen. This was fairly simple except for the positioning of the health bar on the screen. 
+
+Week 8
+
+This was another week of Sprint Review. We mainly focused on making a powerpoint presentation and discussing our presentation. We wanted every person to speak. We were able to add in ranged weapons before the presentation. This is the lightning bolt scroll. It still wraps around corners of blocks which is strange but it does work. We got solid feedback on our work.
