@@ -44,3 +44,11 @@ This week we were focusing on graphical user interface. This included things lik
 Week 7 Journal
 
 This week we continued to work with the graphical user interface and customize it to be more to our liking. This was giving us a little bit of trouble just because of  some settings being a little annoying to deal with than we originally anticipated. We also looked more into the items that we were talking about implementing from last week's journal. We have not implemented any of the ranged weapons yet, but we are continuing to get them in the game.
+
+
+
+----
+
+Week 8 Journal
+
+This week was dedicated to preparing for the Sprint 2 review. We had to debug some of the code we spoke about in our sprint review. This included things like perfecting the lightning scroll and putting the finishing touches on the inventory gui. Other than working on the actual game, we organized how we were going to lay out our sprint review, which included making slides for our presentation. 
