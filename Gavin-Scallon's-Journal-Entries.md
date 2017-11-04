@@ -1,15 +1,32 @@
 Week 1 Journal Entry
 
-Week of: Saturday, September 2nd - Friday, September 8th
 
 I spent this week playing roguelike games and researching game development techniques. I also checked out a Python programming book out of the library to use as a resource when designing the game, since I am not as familiar with Python as I am with other languages. I have focused on the randomness aspects of the map generation and monsters on each level.
 
 
 Week 2 Journal Entry
 
-Week of: Saturday, September 9th - Friday, September 15th
-
-
 
 This week I installed the libtcod Python library on my machine and began going through the rogue-like gamebuilder tutorial. Our group has begun generating map, monster, and character ability ideas. The project has been set up in Pycharm and I will spend this week building out the first levels of the game and focusing on the AI generation.
+
+Week 3
+
+
+Week 4
+
+
+Week 5
+
+
+Week 6
+
+Week 7
+
+This week we implemented changes with the GUI. We spent a lot of time trying to figure out the correct layout that would enhance the user gameplay without distracting from it. I also spent time attempting to come up with a set of functions that would enable the player character to advance to the next level once the final room was reached. I had difficulty getting the final room located with the functions and the character was not able to advance. We will have to continue to work on this issue.
+
+Week 8
+
+This week I focused on the Sprint presentation and assisted my group members with the creation of the lightning scroll. We could not figure out how to prevent the scroll from shooting around the room corners, however, it is working normally otherwise. I believe the issue is that we are not getting the lighting to stop when it reaches the wall coordinates. I will continue to work on fixing this issue. For the presentation, I created a few slides and rehearsed with my group to go over what would be said during the Sprint review.
+
+Week 9
 
