@@ -52,3 +52,11 @@ This week we continued to work with the graphical user interface and customize i
 Week 8 Journal
 
 This week was dedicated to preparing for the Sprint 2 review. We had to debug some of the code we spoke about in our sprint review. This included things like perfecting the lightning scroll and putting the finishing touches on the inventory gui. Other than working on the actual game, we organized how we were going to lay out our sprint review, which included making slides for our presentation. 
+
+
+
+----
+
+Week 9 Journal
+
+We were not able to meet up this week to work on our project due to everyone having a lot of work in our other classes. However, we will be meeting up this week to resume our development and work toward our next sprint's goals.
