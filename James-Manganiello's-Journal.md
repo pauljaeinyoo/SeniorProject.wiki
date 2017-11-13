@@ -29,3 +29,7 @@ This week we worked a lot on the graphical user interface or GUI. This aspect wa
 Week 8
 
 This was another week of Sprint Review. We mainly focused on making a powerpoint presentation and discussing our presentation. We wanted every person to speak. We were able to add in ranged weapons before the presentation. This is the lightning bolt scroll. It still wraps around corners of blocks which is strange but it does work. We got solid feedback on our work.
+
+Week 9
+
+Everyone had a lot of work with other classes this week so we were not able to get as much work done as we would have liked to. We did make some progress with the actually progression in the game. We want to make new levels in the game that the player can move on to, however we are having trouble with simulating the new generation of a map. The issue could be too many function calls. I also foresee an error with the positioning of the character when they reach the new level. The map will be created around them, but where do they start. It would be ideal if we could get an exit on the right hand of the map to lead to an entrance on the left side of the new map.
