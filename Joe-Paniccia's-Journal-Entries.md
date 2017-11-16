@@ -22,3 +22,6 @@ During this week we worked on completing our graphical user interface. We also w
 
 Week 7
 This previous week we worked on the aesthetics of our graphical user interface and customizing it to our liking. I also dug deeper into including new items. With this, I looked into new ways I could include on stat and attribute enhancers such as random books that once read would increase a random stat.
+
+Week 10
+During the past weeks, we were able to add the main menu feature as well as tinkering with the idea of experience points and player attributes. With the inventory complete we have delved deeper into creating equipable items that affect the player's stats. We were also able to add a fireball spell which is close to the lightning bolt spell but has an AOE effect.
