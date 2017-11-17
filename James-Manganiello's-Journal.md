@@ -33,3 +33,7 @@ This was another week of Sprint Review. We mainly focused on making a powerpoint
 Week 9
 
 Everyone had a lot of work with other classes this week so we were not able to get as much work done as we would have liked to. We did make some progress with the actually progression in the game. We want to make new levels in the game that the player can move on to, however we are having trouble with simulating the new generation of a map. The issue could be too many function calls. I also foresee an error with the positioning of the character when they reach the new level. The map will be created around them, but where do they start. It would be ideal if we could get an exit on the right hand of the map to lead to an entrance on the left side of the new map.
+
+Week 10
+
+This was a productive week as we finished up the main menu and inventory HUD. The inventory screen is more interactive and much easier to navigate. A feature that I am actually very excited about is the addition of the fireball ball spell. Similar to the lightning spell in its use but it has an area of effect feature that was created by using our tile object. What it does is have the same attack creature setting as the lightning, but we have tiles in a 2 block radius do damage to whatever is standing on them. 
