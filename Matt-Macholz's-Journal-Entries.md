@@ -60,3 +60,11 @@ This week was dedicated to preparing for the Sprint 2 review. We had to debug so
 Week 9 Journal
 
 We were not able to meet up this week to work on our project due to everyone having a lot of work in our other classes. However, we will be meeting up this week to resume our development and work toward our next sprint's goals.
+
+
+
+----
+
+Week 10 Journal
+
+This week we were able to get a main menu feature up and working. We discussed in our last Sprint review that this was a necessary aspect to include in our game. In our opinion, it gives the player a sense of beginning when they open the game, rather than just immediately jumping into gameplay. Additionally, we were able to look into items that can be equipped to the player, which may deteriorate and break over use.  
