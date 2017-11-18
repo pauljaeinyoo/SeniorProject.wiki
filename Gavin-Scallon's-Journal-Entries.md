@@ -31,3 +31,7 @@ This week I focused on the Sprint presentation and assisted my group members wit
 Week 9
 
 I was able to get a rough version of the code for moving the character onto the next level working. However, the program was crashing shortly after the character advanced to the next level. I believe the issue is that there are too many simultaneous function calls occurring when the next level is advanced. I am attempting to resolve the issue by meeting with my fellow group members to work out the bugs. I also spent time in the CS rooms this week viewing the past senior project posters and watched a video uploaded on the villanovauniversity YouTube account of the Fall 2016 senior project presentations. These final presentations were very similar to the sprint presentations, which our group has done a good job of, so next week I will focus on putting together ideas for how we would like to display our poster (in addition to working on code for our Sprint 3 goals).
+
+Week 10
+
+I created the Google Slides presentation for the third sprint presentation and summarized what the group has done so far on the slides. We will continue to fill out the presentation as it draws closer to the presentation date. I was able to get the next level function working as well and am coordinating with my group members on adding items to the game. I need to figure out a good option for the attributes given to the wizards on the next level as well.
