@@ -37,3 +37,7 @@ Everyone had a lot of work with other classes this week so we were not able to g
 Week 10
 
 This was a productive week as we finished up the main menu and inventory HUD. The inventory screen is more interactive and much easier to navigate. A feature that I am actually very excited about is the addition of the fireball ball spell. Similar to the lightning spell in its use but it has an area of effect feature that was created by using our tile object. What it does is have the same attack creature setting as the lightning, but we have tiles in a 2 block radius do damage to whatever is standing on them. 
+
+Week 11.5 
+
+We skipped the log from last week, because of Thanksgiving break, but we have made some real solid progress leading up to sprint review 3. We have a start menu UI system up and a save feature. The save feature was easier than expected. Super easy to just make a save state by writing all information to a file. The file will then be saved where ever the user has the game saved. Adding in new spells like the fire bomb and the disrupt work really well with the mouse click, so that's pretty exciting. As I am writing this I am also working on our group image or logo.  
