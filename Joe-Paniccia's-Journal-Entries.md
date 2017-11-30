@@ -25,3 +25,6 @@ This previous week we worked on the aesthetics of our graphical user interface a
 
 Week 10
 During the past weeks, we were able to add the main menu feature as well as tinkering with the idea of experience points and player attributes. With the inventory complete we have delved deeper into creating equipable items that affect the player's stats. We were also able to add a fireball spell which is close to the lightning bolt spell but has an AOE effect.
+
+Week 11
+As a class, we did not have a progress report due over the Thanksgiving break so this report is a combination of that time and the sprint review. We perfected the menu feature as well as the ability to save the game once it closes. Also two new spells a fire blast and disruption spell. The disruption spell is my favorite spell as it changes the targeted enemies AI to randomly move or if another enemy is close it may even attack it for the player. Also implemented the experience points and attribute increases for level ups as well as new dungeons levels. This really helps the player feel a sense of progression throughout the game.
