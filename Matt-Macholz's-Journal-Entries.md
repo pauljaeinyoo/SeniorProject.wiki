@@ -68,3 +68,11 @@ We were not able to meet up this week to work on our project due to everyone hav
 Week 10 Journal
 
 This week we were able to get a main menu feature up and working. We discussed in our last Sprint review that this was a necessary aspect to include in our game. In our opinion, it gives the player a sense of beginning when they open the game, rather than just immediately jumping into gameplay. Additionally, we were able to look into items that can be equipped to the player, which may deteriorate and break over use.  
+
+
+
+----
+
+Week 11 Journal
+
+As we showed in the sprint review, since our last journal entry we have added a couple new things to our game. We added the fireball and disruption, as well as finished up the the main menu UI as well as the inventory UI. We added new dungeon levels that can be accessed by the player and added experience points that the player can accumulate to level up. There is also now a way for the player to save their game, so they can close it and come back to it at a later time. However, we wanted to make sure we stuck to the roots of the rogue-like game, so permanent death is still in effect. 
