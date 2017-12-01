@@ -35,3 +35,9 @@ I was able to get a rough version of the code for moving the character onto the 
 Week 10
 
 I created the Google Slides presentation for the third sprint presentation and summarized what the group has done so far on the slides. We will continue to fill out the presentation as it draws closer to the presentation date. I was able to get the next level function working as well and am coordinating with my group members on adding items to the game. I need to figure out a good option for the attributes given to the wizards on the next level as well.
+
+Week 11 (off)
+
+Week 12
+
+I am currently working on the PowerPoint file that will be used as our senior project poster. This past week, prior to the Sprint #3 presentations, I helped complete the presentation and also spent time troubleshooting the game to make sure the changes and additions we implemented were functioning correctly. I was also able to add code for additional commentary that would provide the user with more context about the game. I lent assistance with the save functionality because I had helped developed the code for allowing the player's character to advance to the next level, but we were unable to figure out how to save previous level states so that the character could travel back up the staircase to reach the previous level (which would be useful if the player wanted to battle monsters they did not encounter on that level in order to boost XP or pick up any items they missed). Going forward I will be completing the poster and helping to implement the additional features to the game that we had mentioned in the Sprint #3 presentation. 
