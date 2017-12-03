@@ -39,3 +39,6 @@ This week we did not work that much on it because of everyone's hectic schedule.
 Week 10 Journal Entry
 
 We finally added the finishing touches to the menu, and other features of the GUI. Also, we worked more on items and the inventory, adding a fireball spell and other little aesthetic touches to the game.
+
+Week 12 Journal Entry
+This week we completed start menu UI system up and a save feature using the Shelve module. We also added more spells like the fireball scroll and spell of disruption. We also worked on our poster and image.
